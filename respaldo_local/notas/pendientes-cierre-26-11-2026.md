@@ -67,7 +67,7 @@ Los datos son del proyecto Fondecyt 1231122. Sin estos documentos no se puede es
 | 16 | Reclutamiento, criterios de inclusión, edad y sexo. | MI, misma sección |
 | 17 | Protocolo de estímulos y criterio con que se armaron los cuatro grupos. Desde el 27-11 se pide además: contenido y propósito de los estímulos numerados y de las imágenes `emotion` y `blur`, tarea e instrucciones, duración de los estímulos y si las páginas se podían desplazar. | MI, misma sección; RD 6.3; SP 4.3 |
 | 18 | Documentación del montaje de los electrodos. Los datos son compatibles con el montaje por defecto, pero eso no reemplaza el documento. | MI, misma sección (agregado el 26-11); RD 7.8; SP 4.7; `repos/Tesis_MDS/resultados/montaje_ocular_41p_23-11-2026/INFORME.md` |
-| 18b | Condiciones de registro que no constan (agregado el 27-11): referencia, tierra, tipo de electrodo e impedancias del EEG; modelo del seguidor ocular, tamaño de la pantalla y distancia de observación; equipo, sitio de registro y mano de la conductancia de la piel, y si esa mano usaba el mouse; iluminación y temperatura de la sala. | MI, misma sección; SP 4.6.1 y 4.7 |
+| 18b | Condiciones de registro que no constan (agregado el 27-11): referencia, tierra, tipo de electrodo e impedancias del EEG; modelo del seguidor ocular, tamaño de la pantalla y distancia de observación; equipo, sitio de registro y mano de la conductancia de la piel, y si esa mano usaba el mouse; iluminación y temperatura de la sala. | MI, misma sección; SP 4.6.1, 4.6.4 y 4.7 |
 | 19 | Unidad física de la GSR, que la exportación no declara. | MI, misma sección (agregado el 26-11); SP 4.5.2 y 4.6.3 |
 | 20 | Revisión del emparejamiento de P29. | SP 4.3 y 4.6.1 |
 
@@ -131,7 +131,7 @@ No se propone correr ninguno. Solo si se piden.
 | 42 | Red con el filtro de control. | CI, "Queda abierto"; RD 7.10 y 8.9 |
 | 43 | Corrección del desfase entre EEG y seguidor ocular. | CI, "Queda abierto"; RD 7.8 y 8.9 |
 | 44 | Modelo de referencia con variables escaladas por persona; evaluación dejando grupos completos fuera; mínimo de ventanas por persona; indicador de movimiento (desde el 27-11 consta que los archivos de EEG traen tres canales de acelerómetro y la exportación de Tobii, la posición del mouse; no se usaron ni se comprobó su contenido). | RD 8.9 (como trabajo futuro) |
-| 45 | Estabilidad de las pseudoetiquetas y evolución en la sesión con el score continuo (objetivos 3 y 6). | MI, "Hipótesis, objetivos y contribuciones que conviene revisar" (filas del objetivo 3 y de la contribución 6) |
+| 45 | Estabilidad de las pseudoetiquetas y evolución en la sesión con el score continuo (objetivos 3 y 6). | MI, "Hipótesis, objetivos y contribuciones que conviene revisar" (filas de los objetivos 3 y 6 y de la contribución 6); RD 8.9 |
 | 46 | Historial desplazado menos placebo dentro de un mismo estímulo (saldría de predicciones guardadas, sin entrenar; requiere orden del autor y protocolo registrado). | MI (decisión 1); CI, "Queda abierto"; RD 8.4; `repos/Tesis_MDS/documentacion/auditoria_final_23-11-2026/ronda6/SEGUNDA_LECTURA_COMITE.md` (B2 y D) |
 | 47 | Evaluación dejando grupos experimentales fuera (requiere volver a entrenar). | MI (decisión 1); CI, "Queda abierto"; RD 8.9; ENS, pregunta 28 |
 
@@ -158,14 +158,14 @@ Salen de `repos/Tesis_MDS/documentacion/auditoria_final_23-11-2026/ronda7/TERCER
 | 65 | Si la composición de los estímulos (menos de un tercio de las ventanas de atención son sitios web) o la calidad del EEG como registro deben entrar en las cinco limitaciones que nombra la frase inicial de RD 8.8. No se cambió esa lista: es una priorización del autor (pendiente 30). | RD 8.8; ronda 7, O1 y O2 |
 | 66 | "Durante la navegación web" en la hipótesis y en el título: describe el contexto del experimento y no el contenido de la mayoría de las ventanas. No se tocó el esqueleto; está en la minuta como texto por revisar. | MI, "Hipótesis, objetivos y contribuciones que conviene revisar"; pendiente 12 |
 | 67 | Orden de CO 9.7 y de CO 9.3: la tercera lectura pide poner primero lo más sólido (las dos advertencias metodológicas; lo medido sobre los canales frontales) y después las reservas. No se reordenó: las reservas las pidieron lectores anteriores y el orden es una elección del autor. | CO 9.3 y 9.7; ronda 7, sección E |
-| 68 | "No es una confirmación independiente" y sus variantes se repiten en RD 6.3, 6.5, 6.6, 7.1, 8.1, 8.4 y 8.8 y en CO 9.1 y 9.5; la tercera lectura propone dejarlo en 6.5 y 9.1. Tampoco se sacaron de la prosa las advertencias de aprobación del profesor guía (por ejemplo, RD 6.4). No se cambió. | Ronda 7, sección E |
+| 68 | "No es una confirmación independiente" y sus variantes se repiten en RD 6.5, 6.6, 7.1, 8.1, 8.4 y 8.8 y en CO 9.1 y 9.5; la tercera lectura propone dejarlo en 6.5 y 9.1. Tampoco se sacaron de la prosa las advertencias de aprobación del profesor guía (por ejemplo, RD 6.4). No se cambió. | Ronda 7, sección E |
 | 69 | Legibilidad que la tercera lectura pide y no se aplicó: tabla de los cuatro placebos (RD 6.2), tabla de la AUC estratificada (RD 7.2), precedencia de las reglas al anexo (RD 6.4), esquema del soporte de la etiqueta de activación (RD 6.1). Se suma al pendiente 50. | Ronda 7, sección G |
 | 70 | "Señal cruda" se mantuvo como nombre, con la precisión de que está filtrada, escalada y recortada (RD 6.2). La tercera lectura proponía renombrarla "señal sin variables calculadas" en todo el texto y en las láminas. | RD 6.2; PRES (lámina 26); ronda 7, m2 |
 | 71 | Análisis que la tercera lectura lista como nuevos y que no se corrieron (la experimentación está cerrada): espectro del EEG por canal como comprobación de calidad; GSR alineada al inicio de los estímulos; relación entre la etiqueta de atención y la fracción de mirada perdida por ventana; contenido del acelerómetro y de las columnas del navegador; resumen por persona de la calibración del seguidor ocular; resultados por tipo de estímulo con intervalo. | Ronda 7, "Lo que requeriría análisis nuevo" |
 
 ## Pendientes que un documento daba por resueltos y otro por abiertos
 
-Estado después de las correcciones del 26-11 (ronda 4 del bucle).
+Estado después de las correcciones del 26-11 (ronda 4 del bucle); las filas "Número de decisiones" y "Lectura del criterio" están al día con la ronda 9 (27-11).
 
 | Pendiente | Dónde estaba la diferencia | Qué vale hoy |
 |---|---|---|
@@ -176,7 +176,7 @@ Estado después de las correcciones del 26-11 (ronda 4 del bucle).
 | Lecturas pendientes | La bitácora del 23-11 listaba 4; CI, RD y SP, 8. | Valen las 8 (pendiente 22). |
 | Sensibilidad con 7 hojas | MI y LOOP la listaban como experimento opcional; CI y la lámina 32, no. | Es un opcional más (pendiente 41). CI y la lámina 32 ya la listan. |
 | Montaje de los electrodos | RD, SP y PRES lo dan por no documentado; MI no lo pedía al proyecto; `notas/resumen-ultimo-mes-22-11-2026.md` dice "resuelto en lo que permiten los datos". | Sigue faltando el documento (pendiente 18). MI ya lo pide. El resumen del mes conserva su frase: es un registro anterior a la auditoría y lleva aviso. |
-| Número de decisiones | PRES y ENS contaban cinco, más dos al pie; los demás, siete. | Siete. La nota de la portada y la lista de "lo que no se puede decir" del ensayo ya dicen siete; el índice dice "las decisiones abiertas". La lámina 33 sigue mostrando cinco preguntas y las otras dos al pie, y conserva su título ("Necesito decidir cinco cosas con usted"). El plan de tiempo y el guion de la lámina 33 en ENS siguen hablando de "cinco decisiones", por las cinco de esa lámina. |
+| Número de decisiones | PRES y ENS contaban cinco, más dos al pie; los demás, siete. | Siete. La nota de la portada y la lista de "lo que no se puede decir" del ensayo ya dicen siete; el índice dice "las decisiones abiertas". La lámina 33 sigue mostrando cinco preguntas y las otras dos al pie, y conserva su título ("Necesito decidir cinco cosas con usted"). El guion de la lámina 33 en ENS (versiones de 20 y de 10 minutos) sigue rotulado "Cinco decisiones", por las cinco de esa lámina. |
 | Lectura del criterio de "apoyo parcial" | RD, SP, MI y LOOP la dan por abierta, dentro de la decisión 5; CO, CI, PRES y ENS no la mencionaban. | Abierta (pendiente 28). CI ya la menciona en la decisión 5. Desde el 27-11 la traen también la nota de la lámina 30 (PRES) y ENS (nota bajo el guion de la lámina 30 y pregunta 48). CO sigue sin mencionarla. |
 
 ## L. Extensión del borrador de Resultados y Discusión (decisión del autor)
