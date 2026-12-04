@@ -62,7 +62,7 @@ Resultados de la ronda 3:
 - El pendiente del eje "(OOF)" de la lámina 12 quedó corregido en `estilo_tecnico.py` en la ronda 3.
 - **Puntos que quedan para Mario** (no se resolvieron): criterio escrito de "apoyo parcial" frente a la lectura más exigente que usa el borrador; el párrafo nuevo sobre adaptación a la persona (RD 8.5); cuáles son las limitaciones principales (RD 8.8; desde la ronda 4 el borrador nombra cinco); definiciones de los dos placebos tomadas del informe; "prueba" frente a "test"; qué es "lo nuevo desde la última reunión" (lámina 2).
 
-### Ronda 4 — 26-11, 20:40 a 21:40
+### Ronda 4 — 26-11, 20:46 a 21:10
 
 - **Verificación de fondo de la edición editorial** (`ronda5/VERIFICACION_EDITORIAL.md`): 437 unidades con cifra de RD y DF, 48 de CO y 143 de SP emparejadas antes y después; ninguna cambió de contraste, modelo, fecha, particiones, personas ni decisión. 0 bloqueantes, 7 importantes, 17 menores: salvedades que habían salido de Conclusiones sin quedar donde ahora remite, y frases nuevas del editor que afirmaban o priorizaban de más. Aplicadas las 24.
 - **Coherencia final entre documentos** (`ronda5/COHERENCIA_FINAL.md`): 76 hechos cotejados contra CSV y fuentes primarias en 11 documentos; ninguna cifra vigente difiere. 50 correcciones de redacción (0 bloqueantes, 13 importantes): "al menos"/"es ocular" que quedaban en cierre, lámina 33 y READMEs; cinco frente a siete decisiones en presentación y ensayo; "agente independiente" en los READMEs; bitácora sin entrada del 26-11. Aplicadas las 50 por un agente distinto, más cinco restos que quedaban fuera de la lista.
@@ -93,7 +93,7 @@ Resultados de la ronda 5 (informes en `documentacion/auditoria_final_23-11-2026/
 
 ### Ronda 6 — 27-11, 01:40 a 01:52
 
-- **Verificación del diff de la ronda 5** (`ronda7/VERIFICACION_CORRECCIONES_R5.md`): 116 bloques de cambio; ningún hecho falso ni error bloqueante; 3 importantes y 13 menores, casi todos en el ensayo (una cifra no propagada, un recorte que afirmaba ausencia, "desigual entre personas" atribuido al contraste equivocado). Aplicados los 16 y cinco puntos sin propagar. Confirmado por el verificador: orden del registro del 16-11, qué iguala el placebo, cifras dentro del mismo estímulo, nulo de atención, sentido de "alta" en el *Attention Score*.
+- **Verificación del diff de la ronda 5** (`ronda7/VERIFICACION_CORRECCIONES_R5.md`): 116 bloques de cambio; ningún hecho falso ni error bloqueante; 3 importantes y 13 menores, casi todos en el ensayo (una cifra no propagada, un recorte que afirmaba ausencia, "desigual entre personas" atribuido al contraste equivocado). Aplicados los 16 y cinco de los nueve puntos sin propagar. Confirmado por el verificador: orden del registro del 16-11, qué iguala el placebo, cifras dentro del mismo estímulo, nulo de atención, sentido de "alta" en el *Attention Score*.
 - Precisión nueva: las pruebas de robustez del 16-11 también se registraron (12:47) después de ver el contraste principal de ese día (11:56), así que son dirigidas; el borrador, las conclusiones y el cierre lo dicen ahora.
 - Respaldo de la ronda 6: commit `1c915df`, `HEAD` igual a `origin/main`.
 
@@ -111,7 +111,7 @@ Resultado de la ronda 7 (`ronda7/TERCERA_LECTURA_ESPECIALISTA.md`): en diseño y
 - Nada marcado "requiere fuente" entró a la prosa: quedó en notas de trabajo y en los pendientes 55 a 64. `ENSAYO.md` con 66 preguntas.
 - Respaldo de la ronda 7: commit `1998b95`, `HEAD` igual a `origin/main`.
 
-### Ronda 8 — 27-11, 02:20 a 02:55
+### Ronda 8 — 27-11, 02:20 a 02:40
 
 - **Verificación del diff de la ronda 7** (`ronda8/VERIFICACION_CORRECCIONES_R7.md`): 96 afirmaciones nuevas comprobadas en su fuente, 84 exactas; 0 bloqueantes, 2 importantes, 12 menores, ninguna cambia una cifra de resultado. Aplicadas las 14 y dos puntos sin propagar. Nada marcado "requiere fuente" está en la prosa.
 - **Consolidación de los borradores** (copia previa en `ronda8/pre_consolidacion/`, comprobación en `ronda8/comprobar_consolidacion.py`): cada límite con sus cifras en un solo lugar; RD 8.4 en tres bloques (qué se observó, qué lo limita, qué lecturas alternativas no se separaron); RD 8.3.3 con seis candidatos numerados; tabla "Composición de los estímulos" en RD 6.3; lista de lo que no consta en SP 4.6.1. Cifras faltantes: 0; citas y notas de trabajo: todas. No se renumeró ninguna sección.
@@ -131,3 +131,18 @@ Resultados de la ronda 9 (informes en `documentacion/auditoria_final_23-11-2026/
 
 - **Verificación de la consolidación** (`VERIFICACION_CONSOLIDACION.md`): ninguna cifra ni salvedad perdida, ninguna cifra cambiada de contexto, ninguna remisión rota (229 revisadas). 0 bloqueantes, 2 importantes, 15 menores, aplicados. Los importantes eran agregados de la consolidación: "en orden de importancia" en los límites de RD 8.4 (priorización que es del autor; se quitó) y una cláusula marcada "requiere fuente" que había entrado a RD 8.2 (se sacó). Lista de candidatos a anexos (unas 6.900 de las 18.700 palabras del cuerpo) anotada en la sección L de los pendientes; no se movió nada.
 - **Revisión final de la presentación y del ensayo** (`REVISION_FINAL_PRESENTACION.md`): 39 láminas sin texto cortado y con cifras que calzan; 0 bloqueantes, 12 importantes, 21 menores; 6 contradicciones entre respuestas del ensayo y 9 grupos de preguntas duplicadas. Aplicado todo salvo tres menores que el informe da por aceptables y uno que exige información externa. El ensayo tiene ahora guion hablado para la versión de 10 minutos (600 s, 17 láminas, máximo 150 palabras por minuto), índice temático de las 66 preguntas, lista de diez para ensayar primero y el historial de cambios al final. Rótulo de la lámina 23 corregido a "historial desplazado − placebo"; el cambio de diseño tras el cierre V3 pasó al pie visible de la lámina 18. 16 láminas revisadas a tamaño completo.
+- Respaldo de la ronda 9: commit `3630663`, `HEAD` igual a `origin/main`.
+
+### Ronda 10 — 27-11, 06:33: verificación de cierre
+
+Informe: `documentacion/auditoria_final_23-11-2026/ronda10/VERIFICACION_DE_CIERRE.md`.
+
+- Ninguna cifra vigente está mal: los hechos de la tabla maestra tienen el mismo valor, rótulo y certeza en todos los documentos que los citan y coinciden con los CSV. Cero bloqueantes.
+- Las reglas del proyecto se cumplen: ninguna aprobación afirmada, siete decisiones abiertas y en orden, "activación", ninguna lectura cerebral del EEG. `resultados/`, `scripts/` y `Estructura Tesis.md` sin cambios; ningún archivo nuevo en `resultados/` desde el 23-11.
+- Quedaban 7 errores importantes y 37 menores, todos de texto.
+- La presentación está al día (generados idénticos; 16 láminas cambiadas vistas completas).
+- Respaldo completo: `HEAD` igual a `origin/main`; 99 copias de `respaldo_local/` idénticas a sus originales.
+
+El agente que iba a aplicar esas 44 correcciones se cortó a las 06:55 del 27-11 por el límite de uso de la cuenta, sin haber escrito nada. El 03-12-2026 se aplicaron a mano los 7 importantes y 19 menores (los que cambian texto de los borradores, el cierre, la minuta, la presentación y el ensayo). Quedan sin aplicar 18 menores de registro, casi todos precisiones de `notas/pendientes-cierre-26-11-2026.md` y de este archivo; están listados con su texto exacto en el informe de la ronda 10.
+
+El bucle debía terminar el 27-11-2026 a las 09:57. Entre las tres interrupciones por límite de uso se perdieron unas 10 de las 15 horas pedidas.

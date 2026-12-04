@@ -1,6 +1,6 @@
 # Tesis MDS — Baselines multimodales
 
-Estado experimental actualizado al 23-11-2026 (cierre consolidado y auditoría final); textos revisados el 26-11-2026, sin resultados nuevos (informes en `documentacion/auditoria_final_23-11-2026/ronda2` a `ronda5`). Esta entrada reemplaza la descripción anterior del repositorio.
+Estado experimental actualizado al 23-11-2026 (cierre consolidado y auditoría final); textos revisados el 26 y el 27-11-2026, sin resultados nuevos (informes en `documentacion/auditoria_final_23-11-2026/ronda2` a `ronda10`). Esta entrada reemplaza la descripción anterior del repositorio.
 
 Detección temporal multimodal de atención y activación durante navegación web, con EEG,
 GSR, eye tracking y pupilometría. Los baselines estáticos están entrenados y guardados;

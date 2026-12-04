@@ -38,7 +38,7 @@ Son siete, con la numeración de la minuta. Ninguna está tomada. Opciones y con
 
 ## B. Otras decisiones de diseño
 
-Casillas sin marcar en DIS. La quinta casilla de esa nota es la decisión 3.
+Casillas sin marcar en DIS. La cuarta casilla de esa nota es la decisión 3.
 
 | # | Pendiente | Detalle |
 |---|---|---|
@@ -108,7 +108,7 @@ Los datos son del proyecto Fondecyt 1231122. Sin estos documentos no se puede es
 | 31 | Definiciones de los dos placebos de la curva, tomadas del informe. | RD 6.2 (nota de trabajo); `repos/Tesis_MDS/resultados/reapertura_41p_22-11-2026/INFORME.md` |
 | 32 | "Prueba" (SP) frente a "test" (RD, CO, CI, PRES). | SP; LOOP |
 | 33 | Qué es "lo nuevo desde la última reunión" (lámina 2). | PRES (lámina 2); LOOP |
-| 34 | Duración real de la reunión (el ensayo supone 20 minutos). | ENS, "Supuesto de duración" |
+| 34 | Duración real de la reunión (el ensayo supone 20 minutos y trae plan y guion para una versión de 10). | ENS, "Supuesto de duración" |
 | 35 | Redacción de la pregunta de investigación 3 (SP 1.4) y si se mantiene el complemento 5.3. | SP 1.4 y 5.3; ED |
 | 36 | Si se mantienen las subsecciones de CNN, ViT y transferencia del esqueleto. | SP, "Secciones que siguen pendientes" (2.7); ED |
 | 37 | Láminas candidatas a pasar a anexos: 9, 12, 15 y 20. | ENS, "Plan de tiempo" |
@@ -144,9 +144,9 @@ Salen de `repos/Tesis_MDS/documentacion/auditoria_final_23-11-2026/ronda6/SEGUND
 | 48 | Párrafo que describa los estímulos. Redactado en parte el 27-11 en RD 6.3, con los tipos y los conteos de `por_categoria.csv`. Sigue faltando lo que no consta: contenido, duración, tarea e instrucciones (pendiente 17). El 116 de la lámina 4 cuenta nombres de la exportación (95 sin el sufijo de repetición), no contenidos; la lámina ya lo dice así. | RD 6.3 (texto y nota de trabajo); PRES (lámina 4) |
 | 49 | Nombres de las etapas por su contenido en vez de por su fecha. No se cambió: es una elección del autor. | RD 6.6 y capítulo 7 |
 | 50 | Legibilidad de RD 7.2, 7.3, 7.5 y 7.7 (tablas que la segunda lectura pide; "hojas" y "contexto de 32" sin definir antes de 7.5; líneas "Fuentes:" dentro de cada sección). No se cambió. | Segunda lectura, sección E (puntos 2, 3, 6, 7, 8 y 9) |
-| 51 | Recuento del total de pruebas hechas en las doce etapas. No existe. | ENS, pregunta 46 |
+| 51 | Recuento del total de pruebas hechas en las doce etapas. No existe. | ENS, pregunta 4 (la 46 remite a ella) |
 | 52 | Qué modelo se evaluaría en una cohorte nueva (en el análisis con 41 personas hay un modelo por grupo de la validación cruzada) y con qué contraste se calcula el tamaño de muestra. | ENS, pregunta 14 |
-| 53 | La lámina 31 y el guion siguen diciendo "una advertencia"; CO 9.7 nombra dos desde el 27-11. Unificar según lo que se decida en la decisión 5. | PRES (lámina 31); CO 9.7 |
+| 53 | La lámina 31 y su guion nombran desde el 27-11 las dos partes de la advertencia ("una advertencia metodológica en dos partes"); CO 9.7 dice "dos advertencias metodológicas". Queda la pregunta 5 de la lámina 33 y su guion en ENS, que dicen "apoyo parcial más una advertencia metodológica". Unificar según lo que se decida en la decisión 5. | PRES (láminas 31 y 33); ENS (guion de la lámina 33); CO 9.7 |
 | 54 | Otros análisis que la segunda lectura lista como nuevos y que no se corrieron: línea base de identidad del estímulo; intervalos t o BCa y *bootstrap* por grupo experimental; mínimo de ventanas por persona y por clase; placebo del mismo estímulo con ventanas posteriores; etiqueta de activación con filtro causal y etiqueta de atención con pesos iguales. | Segunda lectura, sección D |
 
 ## K. Pendientes agregados el 27-11-2026 (tercera lectura, especialista)
@@ -177,11 +177,17 @@ Estado después de las correcciones del 26-11 (ronda 4 del bucle).
 | Sensibilidad con 7 hojas | MI y LOOP la listaban como experimento opcional; CI y la lámina 32, no. | Es un opcional más (pendiente 41). CI y la lámina 32 ya la listan. |
 | Montaje de los electrodos | RD, SP y PRES lo dan por no documentado; MI no lo pedía al proyecto; `notas/resumen-ultimo-mes-22-11-2026.md` dice "resuelto en lo que permiten los datos". | Sigue faltando el documento (pendiente 18). MI ya lo pide. El resumen del mes conserva su frase: es un registro anterior a la auditoría y lleva aviso. |
 | Número de decisiones | PRES y ENS contaban cinco, más dos al pie; los demás, siete. | Siete. La nota de la portada y la lista de "lo que no se puede decir" del ensayo ya dicen siete; el índice dice "las decisiones abiertas". La lámina 33 sigue mostrando cinco preguntas y las otras dos al pie, y conserva su título ("Necesito decidir cinco cosas con usted"). El plan de tiempo y el guion de la lámina 33 en ENS siguen hablando de "cinco decisiones", por las cinco de esa lámina. |
-| Lectura del criterio de "apoyo parcial" | RD, SP, MI y LOOP la dan por abierta, dentro de la decisión 5; CO, CI, PRES y ENS no la mencionaban. | Abierta (pendiente 28). CI ya la menciona en la decisión 5. CO, PRES y ENS siguen sin mencionarla. |
+| Lectura del criterio de "apoyo parcial" | RD, SP, MI y LOOP la dan por abierta, dentro de la decisión 5; CO, CI, PRES y ENS no la mencionaban. | Abierta (pendiente 28). CI ya la menciona en la decisión 5. Desde el 27-11 la traen también la nota de la lámina 30 (PRES) y ENS (nota bajo el guion de la lámina 30 y pregunta 48). CO sigue sin mencionarla. |
 
 ## L. Extensión del borrador de Resultados y Discusión (decisión del autor)
 
 El cuerpo de los capítulos 6 a 8 tiene unas 18.700 palabras (sin notas de trabajo ni fuentes). La verificación de la ronda 9 del bucle listó el material que podría pasar a anexos sin perder contenido, unas 6.900 palabras, con lo que el cuerpo quedaría cerca de 11.800. No se movió nada: decidir qué sale del cuerpo es del autor. La tabla completa, con sección y extensión de cada bloque, está en `repos/Tesis_MDS/documentacion/auditoria_final_23-11-2026/ronda9/VERIFICACION_CONSOLIDACION.md`. Los bloques mayores: lista completa de limitaciones de 8.8 (1.340 palabras, dejando en el cuerpo las cinco principales), estabilidad entre grupos de 7.5 (520), términos y composición de los estímulos de 6.3 (430), tabla de etapas de 6.6 (410), montaje y sincronía de 7.8 (380) y diferencias entre personas de 7.11 (365).
 
 Dos puntos de redacción que también quedan para el autor: el orden de los límites en RD 8.4 (ya no se declara "en orden de importancia"), y que "evidencia acotada" tiene tres objetos distintos en RD 8.1 (la mejora proviene de la fisiología de las ventanas previas), RD 8.4 (no se explica solo por la persona) y CO 9.7 (el historial ayuda a predecir); la de 8.1 es la más fuerte.
+
+## M. Agregados de la verificación de cierre (ronda 10, aplicados el 03-12-2026)
+
+- **Requiere fuente:** que un movimiento o una respiración profunda produzcan a la vez una respuesta en la GSR y artefactos de varios segundos en el EEG, la mirada y la pupila. Salió de la prosa de RD 8.4 y quedó como nota de trabajo.
+- **Faltaban en esta lista:** la corrección de la pupila por luminancia (fila 4.4 de SP); la comprobación estratificada con la posición, no registrada ni auditada, que menciona RD 8.8; y las cifras que siguen sin verificar porque exigen entrenar o reajustar (importancias por permutación, selección de componentes de la ICA, AUC por fold de la búsqueda de hojas).
+- **Quedan sin aplicar 18 correcciones menores de registro** de `repos/Tesis_MDS/documentacion/auditoria_final_23-11-2026/ronda10/VERIFICACION_DE_CIERRE.md` (números 18, 19, 23 a 26, 29, 31, 32, 35 a 38 y 40 a 42 de ese informe, y dos de formato).
 

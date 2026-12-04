@@ -6,7 +6,7 @@ Estado: Mario Romero pidió este cierre el 23-11-2026. No hay aprobación del pr
 
 ## Conclusión general
 
-Evidencia mixta, con **apoyo parcial** a la hipótesis de temporalidad, que proviene de activación. Con el diseño original (entrenamiento, validación y test por separado), el cierre V3 del 16-11 no había mostrado una ventaja consistente en ninguna de las dos variables; el análisis con validación cruzada sobre 41 personas se registró menos de cuatro minutos después del commit de ese resultado (`005a499`, 11:35:40, y `1bbb083`, 11:39:06). El apoyo parcial depende de ese cambio de diseño y se refiere al historial reciente resumido con estadísticos, no a un modelo secuencial ni a la combinación de señales.
+Evidencia mixta, con **apoyo parcial** a la hipótesis de temporalidad (encuadre provisorio; decisión 5, abierta), que proviene de activación. Con el diseño original (entrenamiento, validación y test por separado), el cierre V3 del 16-11 no había mostrado una ventaja consistente en ninguna de las dos variables; el análisis con validación cruzada sobre 41 personas se registró menos de cuatro minutos después del commit de ese resultado (`005a499`, 11:35:40, y `1bbb083`, 11:39:06). El apoyo parcial depende de ese cambio de diseño y se refiere al historial reciente resumido con estadísticos, no a un modelo secuencial ni a la combinación de señales.
 
 | Pregunta | Atención | Activación |
 |---|---|---|

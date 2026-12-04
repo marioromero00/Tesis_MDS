@@ -2,7 +2,7 @@
 
 ## 01. ¿Sirve el historial de señales para predecir atención y activación?
 
-Le cuento qué pasó desde la última reunión. Corregí un error en la etiqueta de activación y repetí todo con 41 personas. El historial ayuda a predecir activación, con un efecto pequeño y con respaldo solo para los 6 s previos. En atención la mejora existe pero no viene de las ventanas previas, y cerca de un tercio de lo que detecta el EEG depende de componentes ligados a los ojos, leído como cota inferior. Al final hay siete decisiones que necesito tomar con usted: cinco en la última lámina y dos al pie.
+Le cuento qué pasó desde la última reunión. Corregí un error en la etiqueta de activación y repetí todo con 41 personas. Hay evidencia acotada de que el historial ayuda a predecir activación, con un efecto pequeño y con respaldo solo para los 6 s previos. En atención la mejora existe pero no viene de las ventanas previas, y cerca de un tercio de lo que detecta el EEG depende de componentes ligados a los ojos, leído como cota inferior. Al final hay siete decisiones que necesito tomar con usted: cinco en la última lámina y dos al pie.
 
 ## 02. De qué voy a hablar
 
@@ -86,7 +86,7 @@ Comparé el historial real con un placebo y con una sola variable: los segundos 
 
 ## 22. En atención, la etiqueta depende de cuánto lleva la persona en la página
 
-Al entrar a una página, la etiqueta de atención cae a 37 % entre el segundo 2 y 3 y después sube hasta 62 %. El modelo con historial aprendía eso a través del largo del historial. Lo más probable es que refleje cómo se arma la etiqueta con fijaciones y mirada al cambiar de página; no separé cuánto es conducta y cuánto es el cálculo de las fijaciones. Este análisis lo hice después de ver el placebo, así que es explicativo.
+Al entrar a una página, la etiqueta de atención cae a 37 % entre el segundo 2 y 3 y después sube hasta 62 %. El modelo con historial aprendía eso a través del largo del historial. Podría reflejar cómo se arma la etiqueta con fijaciones y mirada al cambiar de página; no separé cuánto es conducta y cuánto es el cálculo de las fijaciones. Este análisis lo hice después de ver el placebo, así que es explicativo.
 
 ## 23. En activación, el historial de la misma página supera a un placebo de otras páginas
 
@@ -118,7 +118,7 @@ La respuesta corta: hay evidencia acotada de que el historial reciente ayuda a p
 
 ## 30. Conclusiones provisorias: apoyo parcial
 
-Son las conclusiones del borrador del capítulo 9. Con el encuadre provisorio, que es una de las decisiones abiertas, la hipótesis se apoya en parte, y solo por activación. Ojo: “apoyo parcial” es una de tres lecturas. Con el diseño original no había evidencia; con el segundo diseño y el criterio escrito al pie de la letra, la ventaja aparece en las dos variables; yo pido además que venga de las ventanas previas, y esa exigencia no está en el criterio escrito. Cuál corresponde es parte de la decisión 5. El efecto se sostiene frente al placebo, que viene de otras páginas, pero es pequeño, desigual entre personas (en el contraste con y sin historial mejoran 23 de 41) y con respaldo solo para los 6 s previos: a 12 s es inconcluso (+0,024). En atención, lo que parecía temporal era la posición dentro de la página. Al controlar la posición, el efecto de activación conserva su tamaño (+0,032) pero queda inconcluso. El +0,046 de esta lámina, de la 23 y de la 29 es el contraste registrado el 16-11, después de ver que el historial completo le ganaba al placebo; la curva del 22-11 da +0,047 a 6 s (una partición, 40 personas). Con las particiones originales no había una ventaja consistente, y lo que tiene apoyo es un resumen del historial, no un modelo secuencial ni la combinación de señales.
+Son las conclusiones del borrador del capítulo 9. Con el encuadre provisorio, que es una de las decisiones abiertas, la hipótesis se apoya en parte, y solo por activación. Ojo: “apoyo parcial” es una de tres lecturas. Con el diseño original no había evidencia; con el segundo diseño y el criterio escrito al pie de la letra, la ventaja aparece en las dos variables; yo pido además que venga de las ventanas previas, y esa exigencia no está en el criterio escrito. Cuál corresponde es parte de la decisión 5. El efecto se sostiene frente al placebo, que viene de otras páginas, pero es pequeño, desigual entre personas (en el contraste con y sin historial mejoran 23 de 41) y con respaldo solo para los 6 s previos: a 12 s es inconcluso (+0,024). En atención, lo que parecía temporal era la posición dentro de la página. Al controlar la posición, la diferencia en activación tiene un tamaño parecido (+0,032), pero queda inconclusa. El +0,046 de esta lámina, de la 23 y de la 29 es el contraste registrado el 16-11, después de ver que el historial completo le ganaba al placebo; la curva del 22-11 da +0,047 a 6 s (una partición, 40 personas). Con las particiones originales no había una ventaja consistente, y lo que tiene apoyo es un resumen del historial, no un modelo secuencial ni la combinación de señales.
 
 ## 31. Conclusiones: qué detecta el EEG
 

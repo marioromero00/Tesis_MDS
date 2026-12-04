@@ -281,3 +281,18 @@ A pedido de Mario. Sin resultados nuevos: no se entrenó ningún modelo ni se ag
 - **Estado de los documentos**: decisiones abiertas, siete (numeración de la minuta), ninguna tomada. Presentación, versión 7, 39 láminas. `ENSAYO.md`, 37 preguntas.
 - **Pendientes de la entrada del 23-11 que quedaron resueltos**: las predicciones idénticas de E1 no son un error (`ronda2/DIAGNOSTICO_E1_POSICION.md`); los anexos A, B, D y E llevan la advertencia de "análisis anterior"; los rótulos −0,002 y +0,006 de los gráficos coinciden con los CSV (el redondeo doble es del INFORME); las referencias por leer en texto completo son 8, no 4.
 - **Correcciones a entradas anteriores, que no se editan**: el intervalo de la caída por limpieza ocular es [+0,044; +0,075]; la lámina 29 muestra +0,046 sobre el placebo; la lectura vigente es "cerca de un tercio de la detección sobre el azar depende de componentes ligados a los ojos", no "al menos"; las auditorías se hicieron con un asistente automático a pedido del autor y no son la revisión de un tercero.
+
+## 27-11-2026 — Bucle de revisión (rondas 5 a 10)
+
+Sin resultados nuevos: no se entrenó ni se agregó ningún análisis. Registro ronda por ronda en `notas/loop-revision-26-11-2026.md`; informes en `repos/Tesis_MDS/documentacion/auditoria_final_23-11-2026/ronda6` a `ronda10`.
+
+- **Ronda 4** quedó en el commit `cf2e84c`.
+- **Ronda 5** (`4202b16`): recálculo de los descriptivos que la auditoría del 23-11 no había verificado (928 valores; ninguno cambia una decisión) y segunda lectura de comisión (el contraste del historial desplazado frente al placebo se fijó tras ver el placebo de robustez; el placebo no iguala el estímulo).
+- **Ronda 6** (`1c915df`): verificación del diff de la ronda 5.
+- **Ronda 7** (`1998b95`): tercera lectura, de psicofisiología ("navegación web" es el 29 % de las ventanas de atención y el 46 % de las de activación; calidad del EEG como registro no establecida).
+- **Ronda 8** (`d8e1f1e`): verificación del diff de la ronda 7 y consolidación de los borradores.
+- **Ronda 9** (`3630663`): verificación de la consolidación y revisión final de la presentación y del ensayo.
+- **Ronda 10**: verificación de cierre (`ronda10/VERIFICACION_DE_CIERRE.md`): ninguna cifra vigente está mal; 0 bloqueantes, 7 importantes y 37 menores, todos de texto. Aplicados los 7 importantes y 19 menores el 03-12-2026; los 18 menores restantes, de registro, quedan listados en ese informe.
+- **Estado de los documentos**: siete decisiones abiertas (numeración de la minuta), ninguna tomada; presentación versión 7, 39 láminas; `ENSAYO.md` con 66 preguntas y guion hablado de 20 y de 10 minutos; lista única de pendientes en `notas/pendientes-cierre-26-11-2026.md`.
+- Donde la entrada del 23-11 dice "profesor PCA" debe leerse "*Modelo Profesor* con PCA".
+- El bucle se interrumpió tres veces por el límite de uso de la cuenta (26-11 21:20 a 27-11 01:10; 27-11 03:00 a 06:10; y desde las 06:55 del 27-11). El cierre se completó el 03-12-2026.

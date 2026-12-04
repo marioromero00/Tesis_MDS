@@ -49,7 +49,7 @@ Histórico: [Cierre V2 del 01-11-2026](repos/Tesis_MDS/documentacion/Cierre_Expe
 - [Diseño de etiquetas y modelos](documentos/01%20Tesis%20MDS/Diseno%20Metodologico/).
 - [Código y documentación experimental](repos/Tesis_MDS/README.md).
 - [Presentaciones](repos/Tesis_MDS/presentaciones/).
-- [Bitácora reciente, hasta el 26-11-2026](notas/bitacora.md) y [registro del bucle de revisión del 26-11-2026](notas/loop-revision-26-11-2026.md).
+- [Bitácora reciente, hasta el 27-11-2026](notas/bitacora.md) y [registro del bucle de revisión del 26-11-2026](notas/loop-revision-26-11-2026.md).
 - [Lista única de pendientes para cerrar la tesis, armada el 26-11-2026](notas/pendientes-cierre-26-11-2026.md): ninguna decisión está tomada.
 - [Informe de recuperación y hashes](notas/restauracion-vault-01-11-2026.json).
 
