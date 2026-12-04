@@ -296,3 +296,7 @@ Sin resultados nuevos: no se entrenó ni se agregó ningún análisis. Registro 
 - **Estado de los documentos**: siete decisiones abiertas (numeración de la minuta), ninguna tomada; presentación versión 7, 39 láminas; `ENSAYO.md` con 66 preguntas y guion hablado de 20 y de 10 minutos; lista única de pendientes en `notas/pendientes-cierre-26-11-2026.md`.
 - Donde la entrada del 23-11 dice "profesor PCA" debe leerse "*Modelo Profesor* con PCA".
 - El bucle se interrumpió tres veces por el límite de uso de la cuenta (26-11 21:20 a 27-11 01:10; 27-11 03:00 a 06:10; y desde las 06:55 del 27-11). El cierre se completó el 03-12-2026.
+
+## 03-12-2026 — PDF de la presentación
+
+A pedido de Mario se generó `presentaciones/avances_tesis_06-11-2026/Avances_Tesis_MDS.pdf` (39 páginas, 16:9) a partir de capturas de las láminas vigentes. No lo produce `crear_presentacion.py`: hay que rehacerlo si cambian las láminas. El texto del PDF no es seleccionable.
