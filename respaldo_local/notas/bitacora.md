@@ -300,3 +300,5 @@ Sin resultados nuevos: no se entrenó ni se agregó ningún análisis. Registro 
 ## 03-12-2026 — PDF de la presentación
 
 A pedido de Mario se generó `presentaciones/avances_tesis_06-11-2026/Avances_Tesis_MDS.pdf` (39 páginas, 16:9) a partir de capturas de las láminas vigentes. No lo produce `crear_presentacion.py`: hay que rehacerlo si cambian las láminas. El texto del PDF no es seleccionable.
+
+El mismo día, a pedido de Mario, el PDF se rehízo sin la barra lateral de índice. Lo genera `presentaciones/avances_tesis_06-11-2026/crear_pdf.py` desde `index.html` (el HTML conserva la barra); las 39 páginas se revisaron en la hoja `revision/hoja_pdf.png`.
