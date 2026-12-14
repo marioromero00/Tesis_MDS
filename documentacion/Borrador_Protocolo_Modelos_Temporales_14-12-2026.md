@@ -1,6 +1,6 @@
 # Borrador de protocolo: modelos temporales con 41 personas (14-12-2026)
 
-**Estado: borrador para que Mario lo revise y lo apruebe. No está registrado y no se ha entrenado nada.**
+**Estado: aprobado por Mario el 14-12-2026 con las recomendaciones de la sección 8 (4 arquitecturas, hiperparámetros fijos, 5 particiones, ambas tareas). Registrado en `resultados/modelos_temporales_41p_14-12-2026/protocolo.json` con el script `scripts/modelos_temporales_41p.py`.**
 Cuando Mario lo apruebe: se escribe `scripts/modelos_temporales_41p.py`, se registra `resultados/modelos_temporales_41p_<fecha>/protocolo.json` (con el hash del script y de cada entrada) en un commit propio, y recién después se corre una sola vez. Al terminar, auditoría independiente antes de escribir el informe.
 
 ## 1. Pregunta

@@ -306,3 +306,7 @@ El mismo día, a pedido de Mario, el PDF se rehízo sin la barra lateral de índ
 ## 14-12-2026 — Borrador de protocolo de modelos temporales
 
 A pedido de Mario se redactó `repos/Tesis_MDS/documentacion/Borrador_Protocolo_Modelos_Temporales_14-12-2026.md`: LSTM, BiLSTM, TCN y Transformer con el diseño de 41 personas, contrastados con el HGB con historial (8 pruebas principales, Holm, mismas reglas del cierre). **Es un borrador: no está registrado y no se entrenó nada.** Quedan cuatro decisiones de Mario (arquitecturas, hiperparámetros fijos o búsqueda anidada, número de particiones, tareas) antes de escribir el script y registrar el protocolo.
+
+## 14-12-2026 — Protocolo de modelos temporales registrado
+
+Mario aprobó el borrador con las recomendaciones: 4 arquitecturas (LSTM, BiLSTM, TCN, Transformer), hiperparámetros fijos iguales a la GRU del cierre, 5 particiones de la reapertura y ambas tareas. Script `scripts/modelos_temporales_41p.py`; protocolo `resultados/modelos_temporales_41p_14-12-2026/protocolo.json` (13 entradas con hash), registrado antes de correr. Prueba previa: las cinco redes son invariantes al relleno (no ven ventanas posteriores a la actual); tiempo medido con datos sintéticos, unas 8 h en total. Se ejecuta una vez.
