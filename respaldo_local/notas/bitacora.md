@@ -302,3 +302,7 @@ Sin resultados nuevos: no se entrenó ni se agregó ningún análisis. Registro 
 A pedido de Mario se generó `presentaciones/avances_tesis_06-11-2026/Avances_Tesis_MDS.pdf` (39 páginas, 16:9) a partir de capturas de las láminas vigentes. No lo produce `crear_presentacion.py`: hay que rehacerlo si cambian las láminas. El texto del PDF no es seleccionable.
 
 El mismo día, a pedido de Mario, el PDF se rehízo sin la barra lateral de índice. Lo genera `presentaciones/avances_tesis_06-11-2026/crear_pdf.py` desde `index.html` (el HTML conserva la barra); las 39 páginas se revisaron en la hoja `revision/hoja_pdf.png`.
+
+## 14-12-2026 — Borrador de protocolo de modelos temporales
+
+A pedido de Mario se redactó `repos/Tesis_MDS/documentacion/Borrador_Protocolo_Modelos_Temporales_14-12-2026.md`: LSTM, BiLSTM, TCN y Transformer con el diseño de 41 personas, contrastados con el HGB con historial (8 pruebas principales, Holm, mismas reglas del cierre). **Es un borrador: no está registrado y no se entrenó nada.** Quedan cuatro decisiones de Mario (arquitecturas, hiperparámetros fijos o búsqueda anidada, número de particiones, tareas) antes de escribir el script y registrar el protocolo.
