@@ -310,3 +310,7 @@ A pedido de Mario se redactó `repos/Tesis_MDS/documentacion/Borrador_Protocolo_
 ## 14-12-2026 — Protocolo de modelos temporales registrado
 
 Mario aprobó el borrador con las recomendaciones: 4 arquitecturas (LSTM, BiLSTM, TCN, Transformer), hiperparámetros fijos iguales a la GRU del cierre, 5 particiones de la reapertura y ambas tareas. Script `scripts/modelos_temporales_41p.py`; protocolo `resultados/modelos_temporales_41p_14-12-2026/protocolo.json` (13 entradas con hash), registrado antes de correr. Prueba previa: las cinco redes son invariantes al relleno (no ven ventanas posteriores a la actual); tiempo medido con datos sintéticos, unas 8 h en total. Se ejecuta una vez.
+
+## 15-12-2026 — Modelos temporales: resultados y auditoría
+
+Corrida única terminada (14-12 18:46 a 15-12 00:53); predicciones en `0c2fef3`. Control: `hgb_c32 − hgb_c1` reproduce exactamente P1 de la reapertura. Principales (Holm sobre 8): en atención LSTM, BiLSTM, TCN y Transformer son **inferiores** al HGB con historial (−0,027 a −0,040) y quedan al nivel del HGB sin historial; en activación, **inconcluso** (+0,008 a +0,031, IC incluyen 0; AUC 0,55–0,59). Auditoría independiente: resultados válidos con reservas; recálculo exacto. Hallazgo no declarado: el contexto efectivo es corto (atención: mediana 5 ventanas, solo 0,8 % con 32). Informe: `resultados/modelos_temporales_41p_14-12-2026/INFORME.md`. No se modificaron los borradores de la tesis.
