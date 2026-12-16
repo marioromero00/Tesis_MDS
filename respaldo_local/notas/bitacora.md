@@ -314,3 +314,11 @@ Mario aprobó el borrador con las recomendaciones: 4 arquitecturas (LSTM, BiLSTM
 ## 15-12-2026 — Modelos temporales: resultados y auditoría
 
 Corrida única terminada (14-12 18:46 a 15-12 00:53); predicciones en `0c2fef3`. Control: `hgb_c32 − hgb_c1` reproduce exactamente P1 de la reapertura. Principales (Holm sobre 8): en atención LSTM, BiLSTM, TCN y Transformer son **inferiores** al HGB con historial (−0,027 a −0,040) y quedan al nivel del HGB sin historial; en activación, **inconcluso** (+0,008 a +0,031, IC incluyen 0; AUC 0,55–0,59). Auditoría independiente: resultados válidos con reservas; recálculo exacto. Hallazgo no declarado: el contexto efectivo es corto (atención: mediana 5 ventanas, solo 0,8 % con 32). Informe: `resultados/modelos_temporales_41p_14-12-2026/INFORME.md`. No se modificaron los borradores de la tesis.
+
+## 16-12-2026 — Seguimientos dirigidos S1 y S2 registrados; borrador de paper encargado
+
+Mario pide seguir mejorando "hasta resultados concluyentes" y sacar un paper. Según su regla (concluyente = análisis registrado con más potencia, no búsqueda de significancia) se fijó un número cerrado de seguimientos, cada uno registrado antes de correr, ejecutado una vez y reportado aunque dé nulo; todos son **dirigidos** (propuestos tras ver la etapa del 14-12 y su auditoría).
+
+- **S1, contexto continuo** (`scripts/contexto_continuo_41p.py`, protocolo `e7f1987`): historial de reloj de la sesión, [t − 31 s, t], sin reiniciar por segmento ni estímulo (mediana en atención de 5 a 24 ventanas; en activación de 9 a 27). Mismo diseño que la etapa del 14-12. Corriendo desde el 16-12 14:52.
+- **S2, búsqueda anidada** (`scripts/busqueda_anidada_41p.py`, protocolo `8ea2c97`, registrado antes de conocer S1): partición 1101, validación interna de 5 personas por grupo, grilla pequeña para redes y HGB. Se lanza sola al terminar S1. Antes del registro se hizo una prueba de humo del código en una carpeta temporal (una configuración, una época, un grupo, activación), sin calcular métricas; se borró.
+- Borrador de paper en inglés encargado a un agente: `documentos/01 Tesis MDS/Paper/Borrador Paper 16-12-2026.md`.
