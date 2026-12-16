@@ -1,0 +1,453 @@
+{
+  "created_utc": "2026-12-16T17:52:41.210682+00:00",
+  "approval": "Mario pide el 16-12-2026 seguir mejorando hasta resultados concluyentes. Se interpreta, según su regla (concluyente = análisis registrado, no búsqueda de significancia), como un número fijo de seguimientos dirigidos, cada uno registrado antes de correr y ejecutado una vez. Este es S1.",
+  "directed": true,
+  "inputs": {
+    "scripts/contexto_continuo_41p.py": "40140aa655f6704724af59ac946abbdd8b06c7ab76676599c124ec069f6543c6",
+    "scripts/modelos_temporales_41p.py": "65c8e2bdafe38ccf3a4aed498d38e9ddd6dcf6d2340e1c895fa2ee9537e89c06",
+    "scripts/cierre_experimental_v3.py": "36e780dbde2df7eaf4889a67dd08472ad152758de3c22227d759150503213082",
+    "scripts/cierre_final_41p.py": "e8aefea1e2f235d7dee64e2408a8fc313f9d70660a35b841fe5ba9532b520eb5",
+    "scripts/reapertura_41p.py": "80c0f28d92f19007499e3baa00ab401bc274e492be3fd55b148dc2c0939daacd",
+    "scripts/atencion_binaria.py": "4a013a727f170f369fbeb74623b1891611fd89bdb0127a130961c0245c73c073",
+    "scripts/temporales_core.py": "c30e747eae85f7cc0153e8f456f628f1f6634d0c35da6c5916ba8b827665b12c",
+    "resultados/modelos_temporales_41p_14-12-2026/protocolo.json": "37914f1f3e8a40c220e9f637c6748805b75b89b948b8b9684416ee7359bf58d4",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_atencion_1101.csv.gz": "2b69d6c2aa6e839468e74a4b0d7e13987e735b4d6645934c95c957dba573169f",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_atencion_1102.csv.gz": "85dee2bd204e491d428a1dbfca6e2907c9887c860ca6e49fb783f5893f0a5eb8",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_atencion_1103.csv.gz": "40ce86fa06b074c78621ba82dd72ef06de83d074b8e6624c92f5d9d9323ddd22",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_atencion_1104.csv.gz": "3424f8d3ac8eb32b280d1c55a5eceac9f982d6d31f187bc2ed3f6e65e226ccd3",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_atencion_1105.csv.gz": "5901d199d74a326471587a7ca267ff3c1e209fa6629fec8a134f872cb8f269c5",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_activacion_1101.csv.gz": "4bb72593df334ba2046e1c91c6673155646756a1eed00385b63378ec1774fa31",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_activacion_1102.csv.gz": "7954419307dcf18b5541ff076df7a726123e0791f9d4fd351990223008b1d42e",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_activacion_1103.csv.gz": "d2b1480496f77b1edcd3d954732689b8719facbe6263b05f6d934c66ed165bbc",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_activacion_1104.csv.gz": "d074969162a3fa4739d31dc353eb431af4b62a43359d0e345bd82158fe3b4517",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_activacion_1105.csv.gz": "e7d91be4301ee6432cc6005a300ca31f9bdf14c77914cdcf729ac73a1d1e94f7",
+    "resultados/preprocesamiento/caracteristicas_multimodales.csv": "dc51dc19ef18cc21ae0343d042f6f37dda8e6d9bac2e34ea99dddd1d4b9cb10a",
+    "resultados/modelado/particion_participantes.csv": "e77953f9a0fdc746e8f52df868f257139d878d49127cbc683b64fc93017f714f",
+    "resultados/etiquetas_gsr_calidad_v2_01-11-2026/etiquetas.csv.gz": "8b40510cf8221d23489b4e8c3ff8ba5f22c76821c2c3b1a6f2b4aa105c70fd2d",
+    "resultados/temporalidad_eeg_v2_validacion_29-10-2026/profesor_final.joblib": "24be0c10ce2602cd625ff9bdde09461f5dc6b44049b075ead97d470357de63b6",
+    "resultados/eeg_por_canal_v2_29-10-2026/caracteristicas_eeg_por_canal.csv.gz": "70bc95280b0d14012f3598ee6eb872692947dcf4b4e67c684311575bb24f069e",
+    "resultados/temporalidad_eeg_v2_validacion_29-10-2026/caracteristicas_validation.csv.gz": "26993ae57d65004eb52e8ab60c0311f958dbe025a23f6e6aeabfab0c82bb0969",
+    "resultados/temporalidad_eeg_v2_test_29-10-2026/caracteristicas_test.csv.gz": "54cf2dfa998ada47d32cdd9eb05f9840680edf79afe289f7a4afb5b4ae1792d6"
+  },
+  "span_s": 31.0,
+  "context": 32,
+  "net": {
+    "hidden": 64,
+    "dropout": 0.3,
+    "epochs": 12,
+    "batch": 256,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "arch": {
+    "lstm": {
+      "layers": 1
+    },
+    "bilstm": {
+      "layers": 1,
+      "per_direction": 32
+    },
+    "tcn": {
+      "blocks": 4,
+      "kernel": 3,
+      "dilations": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    "transformer": {
+      "layers": 2,
+      "heads": 4,
+      "d_model": 64,
+      "feedforward": 128,
+      "attention_dropout": 0.1
+    }
+  },
+  "leaves": {
+    "atencion": 7,
+    "activacion": 15
+  },
+  "hgb": {
+    "max_iter": 300,
+    "l2_regularization": 10.0,
+    "learning_rate": 0.05,
+    "min_samples_leaf": 30,
+    "early_stopping": false,
+    "random_state": 20261116
+  },
+  "folds_rep": {
+    "1101": [
+      [
+        "P15",
+        "P22",
+        "P24",
+        "P34",
+        "P35",
+        "P9"
+      ],
+      [
+        "P10",
+        "P30",
+        "P32",
+        "P33",
+        "P48"
+      ],
+      [
+        "P11",
+        "P18",
+        "P19",
+        "P27",
+        "P38"
+      ],
+      [
+        "P12",
+        "P31",
+        "P36",
+        "P40",
+        "P41"
+      ],
+      [
+        "P16",
+        "P3",
+        "P37",
+        "P4",
+        "P5"
+      ],
+      [
+        "P21",
+        "P26",
+        "P43",
+        "P6",
+        "P8"
+      ],
+      [
+        "P13",
+        "P20",
+        "P28",
+        "P39",
+        "P45"
+      ],
+      [
+        "P2",
+        "P23",
+        "P44",
+        "P46",
+        "P47"
+      ]
+    ],
+    "1102": [
+      [
+        "P22",
+        "P31",
+        "P38",
+        "P39",
+        "P43",
+        "P6"
+      ],
+      [
+        "P16",
+        "P19",
+        "P26",
+        "P28",
+        "P48"
+      ],
+      [
+        "P18",
+        "P2",
+        "P23",
+        "P33",
+        "P8"
+      ],
+      [
+        "P15",
+        "P35",
+        "P41",
+        "P47",
+        "P5"
+      ],
+      [
+        "P11",
+        "P24",
+        "P3",
+        "P37",
+        "P40"
+      ],
+      [
+        "P30",
+        "P32",
+        "P36",
+        "P4",
+        "P44"
+      ],
+      [
+        "P10",
+        "P13",
+        "P20",
+        "P34",
+        "P46"
+      ],
+      [
+        "P12",
+        "P21",
+        "P27",
+        "P45",
+        "P9"
+      ]
+    ],
+    "1103": [
+      [
+        "P11",
+        "P15",
+        "P23",
+        "P32",
+        "P37",
+        "P46"
+      ],
+      [
+        "P24",
+        "P26",
+        "P3",
+        "P35",
+        "P9"
+      ],
+      [
+        "P21",
+        "P27",
+        "P34",
+        "P43",
+        "P48"
+      ],
+      [
+        "P10",
+        "P2",
+        "P4",
+        "P47",
+        "P6"
+      ],
+      [
+        "P18",
+        "P19",
+        "P22",
+        "P40",
+        "P44"
+      ],
+      [
+        "P12",
+        "P20",
+        "P33",
+        "P41",
+        "P5"
+      ],
+      [
+        "P16",
+        "P28",
+        "P36",
+        "P38",
+        "P39"
+      ],
+      [
+        "P13",
+        "P30",
+        "P31",
+        "P45",
+        "P8"
+      ]
+    ],
+    "1104": [
+      [
+        "P2",
+        "P21",
+        "P39",
+        "P44",
+        "P45",
+        "P5"
+      ],
+      [
+        "P12",
+        "P37",
+        "P47",
+        "P48",
+        "P6"
+      ],
+      [
+        "P23",
+        "P38",
+        "P40",
+        "P43",
+        "P9"
+      ],
+      [
+        "P24",
+        "P3",
+        "P36",
+        "P4",
+        "P41"
+      ],
+      [
+        "P10",
+        "P20",
+        "P32",
+        "P33",
+        "P8"
+      ],
+      [
+        "P30",
+        "P31",
+        "P34",
+        "P35",
+        "P46"
+      ],
+      [
+        "P13",
+        "P16",
+        "P18",
+        "P19",
+        "P26"
+      ],
+      [
+        "P11",
+        "P15",
+        "P22",
+        "P27",
+        "P28"
+      ]
+    ],
+    "1105": [
+      [
+        "P19",
+        "P22",
+        "P31",
+        "P41",
+        "P44",
+        "P8"
+      ],
+      [
+        "P16",
+        "P21",
+        "P43",
+        "P47",
+        "P48"
+      ],
+      [
+        "P12",
+        "P23",
+        "P24",
+        "P3",
+        "P35"
+      ],
+      [
+        "P11",
+        "P15",
+        "P27",
+        "P34",
+        "P6"
+      ],
+      [
+        "P18",
+        "P2",
+        "P36",
+        "P38",
+        "P9"
+      ],
+      [
+        "P10",
+        "P32",
+        "P33",
+        "P40",
+        "P5"
+      ],
+      [
+        "P30",
+        "P37",
+        "P39",
+        "P4",
+        "P46"
+      ],
+      [
+        "P13",
+        "P20",
+        "P26",
+        "P28",
+        "P45"
+      ]
+    ]
+  },
+  "models": [
+    "hgb_cont",
+    "gru_cont",
+    "lstm_cont",
+    "bilstm_cont",
+    "tcn_cont",
+    "transformer_cont"
+  ],
+  "margin": 0.02,
+  "coverage": {
+    "atencion": {
+      "original": {
+        "median": 5.0,
+        "mean": 7.813266594516595,
+        "full": 0.007801226551226551
+      },
+      "continuo": {
+        "median": 24.0,
+        "mean": 24.122519841269842,
+        "full": 0.007801226551226551
+      }
+    },
+    "activacion": {
+      "original": {
+        "median": 9.0,
+        "mean": 12.562648355374703,
+        "full": 0.015768056968463885
+      },
+      "continuo": {
+        "median": 27.0,
+        "mean": 25.812817904374363,
+        "full": 0.015768056968463885
+      }
+    }
+  },
+  "confirmatory": {
+    "tests": [
+      "lstm_cont − hgb_cont",
+      "bilstm_cont − hgb_cont",
+      "tcn_cont − hgb_cont",
+      "transformer_cont − hgb_cont"
+    ],
+    "tasks": [
+      "atencion",
+      "activacion"
+    ],
+    "holm": "sobre las 8 pruebas (4 arquitecturas × 2 tareas)",
+    "unit": "AUC por persona promediada sobre las 5 particiones; diferencia pareada por persona"
+  },
+  "secondary": {
+    "tests": [
+      "hgb_cont − hgb_c32",
+      "hgb_cont − hgb_c1",
+      "gru_cont − hgb_cont",
+      "gru_cont − gru_c32",
+      "lstm_cont − lstm_c32",
+      "bilstm_cont − bilstm_c32",
+      "tcn_cont − tcn_c32",
+      "transformer_cont − transformer_c32"
+    ],
+    "p": "sin ajustar, descriptivos"
+  },
+  "inference": "IC 95 % y 90 % bootstrap por persona (20000, semilla 20261029). Permutación de signos bilateral (200000, semilla 20261116).",
+  "decision": {
+    "respaldo": "p Holm < 0,05 e IC95 inferior > 0",
+    "relevante": "además IC95 inferior > 0,02",
+    "nulo": "IC90 dentro de (−0,02; +0,02)",
+    "inferior": "IC95 superior < 0 (precede a nulo)",
+    "resto": "inconcluso"
+  },
+  "limits": "Dirigido: propuesto después de ver la etapa anterior y su auditoría. El historial continuo cruza bordes de estímulo: puede codificar el cambio de página, y la etiqueta de atención tiene un patrón por posición en la página. Mismos límites que modelos_temporales_41p (una configuración, sin búsqueda; 41 personas ya consultadas; decisiones 2, 4 y 6 de la minuta abiertas)."
+}
