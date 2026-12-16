@@ -1,0 +1,289 @@
+{
+  "created_utc": "2026-12-16T17:56:38.035407+00:00",
+  "approval": "Mario pide el 16-12-2026 seguir mejorando hasta resultados concluyentes. Se interpreta, según su regla (concluyente = análisis registrado, no búsqueda de significancia), como un número fijo de seguimientos dirigidos, cada uno registrado antes de correr y ejecutado una vez. Este es S2; se registra antes de conocer los resultados de S1.",
+  "directed": true,
+  "inputs": {
+    "scripts/busqueda_anidada_41p.py": "d45d59bb6d57eb0f1080ebcb4faab1e4fbad61d82cb152893241305d6ba5b83d",
+    "scripts/modelos_temporales_41p.py": "65c8e2bdafe38ccf3a4aed498d38e9ddd6dcf6d2340e1c895fa2ee9537e89c06",
+    "scripts/cierre_experimental_v3.py": "36e780dbde2df7eaf4889a67dd08472ad152758de3c22227d759150503213082",
+    "scripts/cierre_final_41p.py": "e8aefea1e2f235d7dee64e2408a8fc313f9d70660a35b841fe5ba9532b520eb5",
+    "scripts/reapertura_41p.py": "80c0f28d92f19007499e3baa00ab401bc274e492be3fd55b148dc2c0939daacd",
+    "scripts/atencion_binaria.py": "4a013a727f170f369fbeb74623b1891611fd89bdb0127a130961c0245c73c073",
+    "scripts/temporales_core.py": "c30e747eae85f7cc0153e8f456f628f1f6634d0c35da6c5916ba8b827665b12c",
+    "resultados/modelos_temporales_41p_14-12-2026/protocolo.json": "37914f1f3e8a40c220e9f637c6748805b75b89b948b8b9684416ee7359bf58d4",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_atencion_1101.csv.gz": "2b69d6c2aa6e839468e74a4b0d7e13987e735b4d6645934c95c957dba573169f",
+    "resultados/modelos_temporales_41p_14-12-2026/pred_activacion_1101.csv.gz": "4bb72593df334ba2046e1c91c6673155646756a1eed00385b63378ec1774fa31",
+    "resultados/preprocesamiento/caracteristicas_multimodales.csv": "dc51dc19ef18cc21ae0343d042f6f37dda8e6d9bac2e34ea99dddd1d4b9cb10a",
+    "resultados/modelado/particion_participantes.csv": "e77953f9a0fdc746e8f52df868f257139d878d49127cbc683b64fc93017f714f",
+    "resultados/etiquetas_gsr_calidad_v2_01-11-2026/etiquetas.csv.gz": "8b40510cf8221d23489b4e8c3ff8ba5f22c76821c2c3b1a6f2b4aa105c70fd2d",
+    "resultados/temporalidad_eeg_v2_validacion_29-10-2026/profesor_final.joblib": "24be0c10ce2602cd625ff9bdde09461f5dc6b44049b075ead97d470357de63b6",
+    "resultados/eeg_por_canal_v2_29-10-2026/caracteristicas_eeg_por_canal.csv.gz": "70bc95280b0d14012f3598ee6eb872692947dcf4b4e67c684311575bb24f069e",
+    "resultados/temporalidad_eeg_v2_validacion_29-10-2026/caracteristicas_validation.csv.gz": "26993ae57d65004eb52e8ab60c0311f958dbe025a23f6e6aeabfab0c82bb0969",
+    "resultados/temporalidad_eeg_v2_test_29-10-2026/caracteristicas_test.csv.gz": "54cf2dfa998ada47d32cdd9eb05f9840680edf79afe289f7a4afb5b4ae1792d6"
+  },
+  "partition": 1101,
+  "folds": [
+    [
+      "P15",
+      "P22",
+      "P24",
+      "P34",
+      "P35",
+      "P9"
+    ],
+    [
+      "P10",
+      "P30",
+      "P32",
+      "P33",
+      "P48"
+    ],
+    [
+      "P11",
+      "P18",
+      "P19",
+      "P27",
+      "P38"
+    ],
+    [
+      "P12",
+      "P31",
+      "P36",
+      "P40",
+      "P41"
+    ],
+    [
+      "P16",
+      "P3",
+      "P37",
+      "P4",
+      "P5"
+    ],
+    [
+      "P21",
+      "P26",
+      "P43",
+      "P6",
+      "P8"
+    ],
+    [
+      "P13",
+      "P20",
+      "P28",
+      "P39",
+      "P45"
+    ],
+    [
+      "P2",
+      "P23",
+      "P44",
+      "P46",
+      "P47"
+    ]
+  ],
+  "inner_people": {
+    "0": [
+      "P11",
+      "P18",
+      "P31",
+      "P32",
+      "P5"
+    ],
+    "1": [
+      "P15",
+      "P24",
+      "P27",
+      "P39",
+      "P45"
+    ],
+    "2": [
+      "P20",
+      "P21",
+      "P40",
+      "P44",
+      "P9"
+    ],
+    "3": [
+      "P19",
+      "P38",
+      "P39",
+      "P46",
+      "P8"
+    ],
+    "4": [
+      "P11",
+      "P22",
+      "P28",
+      "P46",
+      "P47"
+    ],
+    "5": [
+      "P16",
+      "P30",
+      "P40",
+      "P46",
+      "P47"
+    ],
+    "6": [
+      "P11",
+      "P31",
+      "P35",
+      "P48",
+      "P5"
+    ],
+    "7": [
+      "P31",
+      "P39",
+      "P43",
+      "P48",
+      "P5"
+    ]
+  },
+  "net_grid": [
+    {
+      "dropout": 0.1,
+      "lr": 0.001
+    },
+    {
+      "dropout": 0.1,
+      "lr": 0.0003
+    },
+    {
+      "dropout": 0.3,
+      "lr": 0.001
+    },
+    {
+      "dropout": 0.3,
+      "lr": 0.0003
+    }
+  ],
+  "checkpoints": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "hgb_grid": [
+    {
+      "leaves": 7,
+      "learning_rate": 0.05
+    },
+    {
+      "leaves": 7,
+      "learning_rate": 0.1
+    },
+    {
+      "leaves": 15,
+      "learning_rate": 0.05
+    },
+    {
+      "leaves": 15,
+      "learning_rate": 0.1
+    },
+    {
+      "leaves": 31,
+      "learning_rate": 0.05
+    },
+    {
+      "leaves": 31,
+      "learning_rate": 0.1
+    }
+  ],
+  "net_fixed": {
+    "hidden": 64,
+    "dropout": 0.3,
+    "epochs": 12,
+    "batch": 256,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "arch": {
+    "lstm": {
+      "layers": 1
+    },
+    "bilstm": {
+      "layers": 1,
+      "per_direction": 32
+    },
+    "tcn": {
+      "blocks": 4,
+      "kernel": 3,
+      "dilations": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    "transformer": {
+      "layers": 2,
+      "heads": 4,
+      "d_model": 64,
+      "feedforward": 128,
+      "attention_dropout": 0.1
+    }
+  },
+  "hgb_base": {
+    "max_iter": 300,
+    "l2_regularization": 10.0,
+    "learning_rate": 0.05,
+    "min_samples_leaf": 30,
+    "early_stopping": false,
+    "random_state": 20261116
+  },
+  "context": 32,
+  "selection": "AUC media por persona en la validación interna; empate → primera en el orden de la grilla",
+  "models": [
+    "hgb_c1_anid",
+    "hgb_c32_anid",
+    "gru_anid",
+    "lstm_anid",
+    "bilstm_anid",
+    "tcn_anid",
+    "transformer_anid"
+  ],
+  "margin": 0.02,
+  "confirmatory": {
+    "tests": [
+      "lstm_anid − hgb_c32_anid",
+      "bilstm_anid − hgb_c32_anid",
+      "tcn_anid − hgb_c32_anid",
+      "transformer_anid − hgb_c32_anid"
+    ],
+    "tasks": [
+      "atencion",
+      "activacion"
+    ],
+    "holm": "sobre las 8 pruebas (4 arquitecturas × 2 tareas)",
+    "unit": "AUC por persona en la partición 1101; diferencia pareada por persona"
+  },
+  "secondary": {
+    "tests": [
+      "gru_anid − hgb_c32_anid",
+      "hgb_c32_anid − hgb_c1_anid",
+      "hgb_c32_anid − hgb_c32 fijo",
+      "gru_anid − gru_c32 fijo",
+      "lstm_anid − lstm_c32 fijo",
+      "bilstm_anid − bilstm_c32 fijo",
+      "tcn_anid − tcn_c32 fijo",
+      "transformer_anid − transformer_c32 fijo"
+    ],
+    "p": "sin ajustar, descriptivos"
+  },
+  "inference": "IC 95 % y 90 % bootstrap por persona (20000, semilla 20261029). Permutación de signos bilateral (200000, semilla 20261116).",
+  "decision": {
+    "respaldo": "p Holm < 0,05 e IC95 inferior > 0",
+    "relevante": "además IC95 inferior > 0,02",
+    "nulo": "IC90 dentro de (−0,02; +0,02)",
+    "inferior": "IC95 superior < 0 (precede a nulo)",
+    "resto": "inconcluso"
+  },
+  "limits": "Dirigido: propuesto después de ver la etapa anterior y su auditoría. Una sola partición y una sola validación interna de 5 personas por grupo: la elección es ruidosa. Grilla pequeña. 41 personas ya consultadas; decisiones 2, 4 y 6 de la minuta abiertas."
+}
