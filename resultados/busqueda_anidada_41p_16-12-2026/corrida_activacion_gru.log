@@ -1,0 +1,8 @@
+activacion gru grupo 0 {'dropout': 0.3, 'lr': 0.0003, 'epochs': 4} 21:47
+activacion gru grupo 1 {'dropout': 0.3, 'lr': 0.001, 'epochs': 20} 21:52
+activacion gru grupo 2 {'dropout': 0.1, 'lr': 0.001, 'epochs': 8} 21:55
+activacion gru grupo 3 {'dropout': 0.3, 'lr': 0.0003, 'epochs': 16} 21:59
+activacion gru grupo 4 {'dropout': 0.3, 'lr': 0.0003, 'epochs': 8} 22:02
+activacion gru grupo 5 {'dropout': 0.1, 'lr': 0.0003, 'epochs': 12} 22:05
+activacion gru grupo 6 {'dropout': 0.1, 'lr': 0.0003, 'epochs': 4} 22:08
+activacion gru grupo 7 {'dropout': 0.1, 'lr': 0.001, 'epochs': 8} 22:11

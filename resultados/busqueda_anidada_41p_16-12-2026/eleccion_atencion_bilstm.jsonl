@@ -1,0 +1,8 @@
+{"fold": 0, "best": {"dropout": 0.3, "lr": 0.001, "epochs": 8}, "inner_auc": 0.7433172249687778}
+{"fold": 1, "best": {"dropout": 0.1, "lr": 0.0003, "epochs": 4}, "inner_auc": 0.6600884541031318}
+{"fold": 2, "best": {"dropout": 0.3, "lr": 0.0003, "epochs": 8}, "inner_auc": 0.6788721607399909}
+{"fold": 3, "best": {"dropout": 0.1, "lr": 0.001, "epochs": 4}, "inner_auc": 0.6730110996583977}
+{"fold": 4, "best": {"dropout": 0.1, "lr": 0.001, "epochs": 8}, "inner_auc": 0.6716509630772262}
+{"fold": 5, "best": {"dropout": 0.3, "lr": 0.001, "epochs": 16}, "inner_auc": 0.6870400811977836}
+{"fold": 6, "best": {"dropout": 0.1, "lr": 0.0003, "epochs": 24}, "inner_auc": 0.6899209910838812}
+{"fold": 7, "best": {"dropout": 0.3, "lr": 0.001, "epochs": 8}, "inner_auc": 0.7089382208284374}

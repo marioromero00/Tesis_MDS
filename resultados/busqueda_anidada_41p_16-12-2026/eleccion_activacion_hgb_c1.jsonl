@@ -1,0 +1,8 @@
+{"fold": 0, "best": {"leaves": 7, "learning_rate": 0.05}, "inner_auc": 0.5416095008344741}
+{"fold": 1, "best": {"leaves": 15, "learning_rate": 0.05}, "inner_auc": 0.5864681466791115}
+{"fold": 2, "best": {"leaves": 7, "learning_rate": 0.05}, "inner_auc": 0.507492547783919}
+{"fold": 3, "best": {"leaves": 15, "learning_rate": 0.05}, "inner_auc": 0.567916332449941}
+{"fold": 4, "best": {"leaves": 31, "learning_rate": 0.05}, "inner_auc": 0.5433894934441037}
+{"fold": 5, "best": {"leaves": 31, "learning_rate": 0.1}, "inner_auc": 0.5192079091262649}
+{"fold": 6, "best": {"leaves": 7, "learning_rate": 0.05}, "inner_auc": 0.5852740587098996}
+{"fold": 7, "best": {"leaves": 7, "learning_rate": 0.05}, "inner_auc": 0.5753277261696099}

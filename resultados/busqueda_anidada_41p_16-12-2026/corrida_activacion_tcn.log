@@ -1,0 +1,8 @@
+activacion tcn grupo 0 {'dropout': 0.3, 'lr': 0.0003, 'epochs': 4} 22:10
+activacion tcn grupo 1 {'dropout': 0.1, 'lr': 0.001, 'epochs': 4} 22:29
+activacion tcn grupo 2 {'dropout': 0.3, 'lr': 0.0003, 'epochs': 12} 22:48
+activacion tcn grupo 3 {'dropout': 0.1, 'lr': 0.001, 'epochs': 16} 23:05
+activacion tcn grupo 4 {'dropout': 0.1, 'lr': 0.001, 'epochs': 20} 23:21
+activacion tcn grupo 5 {'dropout': 0.1, 'lr': 0.0003, 'epochs': 12} 23:33
+activacion tcn grupo 6 {'dropout': 0.3, 'lr': 0.0003, 'epochs': 4} 23:43
+activacion tcn grupo 7 {'dropout': 0.1, 'lr': 0.001, 'epochs': 4} 23:52
