@@ -319,9 +319,10 @@ No current-window model was clearly above chance for arousal (Table 11). The CNN
 
 <!-- fuente: documentos/01 Tesis MDS/Escritura/Borrador Resultados y Discusión 23-11-2026.md §7.11; repos/Tesis_MDS/resultados/red_cruda_41p_23-11-2026/INFORME.md; repos/Tesis_MDS/resultados/enfoques_41p_22-11-2026/INFORME.md -->
 
-### 4.7 [S1 continuous context — results pending]
+### 4.7 Follow-up S1: continuous context
 
-> [PENDIENTE] A follow-up analysis using continuous (non-reset) context across stimulus changes is running. Report here: registration date and status (directed), effective context length achieved, primary contrasts against the HGB with the same context summary, and decisions under Table 3. Do not interpret until results and their audit are available.
+Giving the networks a continuous 31-s history (median 24 windows in attention and 27 in arousal, versus 5 and 9; crossing a stimulus boundary in 95% and 92% of rows) did not help them. Against the HGB given the same continuous-history summary, the four architectures remained inferior in attention (LSTM −0.037 [−0.052; −0.024]; BiLSTM −0.042 [−0.058; −0.027]; TCN −0.028 [−0.041; −0.016]; Transformer −0.027 [−0.039; −0.015]; Holm p ≤ 0.0001; negative in all five partitions) and inconclusive in arousal (−0.021 to +0.010, Holm p = 1). In attention, continuous history lowered every model relative to segment-reset history (HGB −0.014 [−0.021; −0.007], secondary, uncorrected). The audit traced this to elapsed time in the stimulus: with segment-reset history, its length encoded how long the page had been on screen; within position strata the HGB difference was +0.0002. The networks' disadvantage against the HGB persisted within position strata (−0.031 to −0.044), so it is not explained by short sequences or by position.
+<!-- fuente: repos/Tesis_MDS/resultados/contexto_continuo_41p_16-12-2026/INFORME.md; AUDITORIA_RESULTADOS.md -->
 
 ### 4.8 [S2 nested hyperparameter search — pending]
 

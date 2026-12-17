@@ -326,3 +326,7 @@ Mario pide seguir mejorando "hasta resultados concluyentes" y sacar un paper. Se
 ## 16-12-2026 — S3 búsqueda amplia anidada registrada
 
 A pedido de Mario. `scripts/busqueda_amplia_41p.py`, protocolo `24bcd8a`, registrado antes de conocer S1 y S2. 48 candidatos (4 representaciones del historial × HGB, regresión logística y ExtraTrees) más ensambles de 3 y 5, elegidos por validación interna de 3 grupos dentro del entrenamiento de cada grupo externo; 5 particiones; principal: s3 − hgb_c32 en cada tarea (Holm sobre 2). Prueba de humo en carpeta temporal (un grupo de activación, 2,1 h en un núcleo; sin calcular métricas externas) y una segunda prueba rápida del código por grupo; ambas borradas. Se lanza sola al terminar S2 (80 tareas, 12 en paralelo; unas 20 h).
+
+## 16-12-2026 — S1 contexto continuo: resultados y auditoría
+
+Corrida única terminada a las 21:44. Atención: las 4 redes siguen **inferiores** al HGB con el mismo historial continuo (−0,027 a −0,042); el historial continuo empeora a todos los modelos frente al historial por segmento porque borra la posición en la página (dentro de tramos de posición, +0,0002 en el HGB). Activación: **inconcluso**. Auditoría: válidos con reservas, recálculo exacto. Informe en `resultados/contexto_continuo_41p_16-12-2026/INFORME.md`; sección 4.7 del borrador de paper actualizada. S2 corriendo.
