@@ -324,9 +324,14 @@ No current-window model was clearly above chance for arousal (Table 11). The CNN
 Giving the networks a continuous 31-s history (median 24 windows in attention and 27 in arousal, versus 5 and 9; crossing a stimulus boundary in 95% and 92% of rows) did not help them. Against the HGB given the same continuous-history summary, the four architectures remained inferior in attention (LSTM −0.037 [−0.052; −0.024]; BiLSTM −0.042 [−0.058; −0.027]; TCN −0.028 [−0.041; −0.016]; Transformer −0.027 [−0.039; −0.015]; Holm p ≤ 0.0001; negative in all five partitions) and inconclusive in arousal (−0.021 to +0.010, Holm p = 1). In attention, continuous history lowered every model relative to segment-reset history (HGB −0.014 [−0.021; −0.007], secondary, uncorrected). The audit traced this to elapsed time in the stimulus: with segment-reset history, its length encoded how long the page had been on screen; within position strata the HGB difference was +0.0002. The networks' disadvantage against the HGB persisted within position strata (−0.031 to −0.044), so it is not explained by short sequences or by position.
 <!-- fuente: repos/Tesis_MDS/resultados/contexto_continuo_41p_16-12-2026/INFORME.md; AUDITORIA_RESULTADOS.md -->
 
-### 4.8 [S2 nested hyperparameter search — pending]
+### 4.8 Follow-up S2: nested hyperparameter search
 
-> [PENDIENTE] Nested hyperparameter search (for the networks and, if included, for the HGB leaves, which would also address the configuration-selection concern of Section 4.3). Report protocol, search space, nesting scheme, and whether the conclusions of Sections 4.3 and 4.4 change.
+With hyperparameters chosen inside each training fold (first partition), the HGB with history did not change (attention −0.001 [−0.004; +0.003] relative to its fixed configuration), so its advantage was not a product of tuning. LSTM, BiLSTM and TCN did not change either and remained inferior to the nested HGB in attention (−0.037 [−0.058; −0.021], −0.034 [−0.055; −0.017], −0.026 [−0.038; −0.015]; Holm p ≤ 0.0002). The Transformer improved with tuning (+0.012 [+0.006; +0.018], secondary, uncorrected) and came close to the HGB (−0.011 [−0.023; −0.001]); this meets the registered "inferior" rule, which does not require Holm, but its Holm-adjusted p was 0.24, so it is reported as inferior without adjusted significance. In arousal all four contrasts were inconclusive (+0.004 to +0.014, intervals about ±0.05), and inner selection was noisy (inner–outer optimism 0.054–0.091 for networks).
+<!-- fuente: repos/Tesis_MDS/resultados/busqueda_anidada_41p_16-12-2026/INFORME.md; AUDITORIA_RESULTADOS.md -->
+
+### 4.9 [S3 broad nested search — results pending]
+
+> [PENDIENTE] Broad nested search (48 candidates: four history representations × HGB, logistic regression and ExtraTrees, plus top-3/top-5 ensembles), selected by 3-fold inner validation within each outer fold, five partitions; primary contrast against the registered HGB with history.
 
 ## 5. Discussion
 

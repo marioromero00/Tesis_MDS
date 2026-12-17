@@ -330,3 +330,9 @@ A pedido de Mario. `scripts/busqueda_amplia_41p.py`, protocolo `24bcd8a`, regist
 ## 16-12-2026 — S1 contexto continuo: resultados y auditoría
 
 Corrida única terminada a las 21:44. Atención: las 4 redes siguen **inferiores** al HGB con el mismo historial continuo (−0,027 a −0,042); el historial continuo empeora a todos los modelos frente al historial por segmento porque borra la posición en la página (dentro de tramos de posición, +0,0002 en el HGB). Activación: **inconcluso**. Auditoría: válidos con reservas, recálculo exacto. Informe en `resultados/contexto_continuo_41p_16-12-2026/INFORME.md`; sección 4.7 del borrador de paper actualizada. S2 corriendo.
+
+## 17-12-2026 — S2 búsqueda anidada: resultados y auditoría; S3 corriendo
+
+S2 terminó a las 00:42 (`03d7de6`). Atención: LSTM, BiLSTM y TCN con búsqueda siguen **inferiores** al HGB con búsqueda (−0,026 a −0,037); el Transformer mejora con búsqueda y queda a −0,011, "inferior" por la regla registrada pero con p Holm 0,24. El HGB no cambia con búsqueda. Activación: **inconcluso**. Auditoría: válidos con reservas, recálculo exacto. Informe en `resultados/busqueda_anidada_41p_16-12-2026/INFORME.md`; sección 4.8 del paper actualizada.
+
+Incidente de lanzamiento de S3: el lanzador en cola parecía caído (no aparecía en `ps` con el filtro usado) y se lanzó otro; al detectar dos `xargs` simultáneos (menos de 1 min después) se detuvieron todos los procesos de S3 antes de que escribieran predicciones, se borraron los logs vacíos y se relanzó un solo lanzador a las 00:45 del 17-12. El protocolo de S3 no cambió.
