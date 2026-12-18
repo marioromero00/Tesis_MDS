@@ -1,0 +1,79 @@
+{
+  "seed": 1105,
+  "fold": 2,
+  "choice": [
+    "ens",
+    3
+  ],
+  "members": [
+    {
+      "rep": "R4",
+      "model": "hgb",
+      "leaves": 63,
+      "learning_rate": 0.05
+    },
+    {
+      "rep": "R2",
+      "model": "hgb",
+      "leaves": 15,
+      "learning_rate": 0.05
+    },
+    {
+      "rep": "R4",
+      "model": "hgb",
+      "leaves": 63,
+      "learning_rate": 0.1
+    }
+  ],
+  "inner_score": 0.6312618526228724,
+  "inner_scores": {
+    "R1|hgb|{\"leaves\": 7, \"learning_rate\": 0.05}": 0.5386322117104517,
+    "R1|hgb|{\"leaves\": 7, \"learning_rate\": 0.1}": 0.5335469085645549,
+    "R1|hgb|{\"leaves\": 15, \"learning_rate\": 0.05}": 0.5288423601040507,
+    "R1|hgb|{\"leaves\": 15, \"learning_rate\": 0.1}": 0.5198956571602584,
+    "R1|hgb|{\"leaves\": 31, \"learning_rate\": 0.05}": 0.5241225518989876,
+    "R1|hgb|{\"leaves\": 31, \"learning_rate\": 0.1}": 0.5163050022700837,
+    "R1|hgb|{\"leaves\": 63, \"learning_rate\": 0.05}": 0.520190201127364,
+    "R1|hgb|{\"leaves\": 63, \"learning_rate\": 0.1}": 0.5157871748833345,
+    "R1|logreg|{\"C\": 0.01}": 0.5267504914373844,
+    "R1|logreg|{\"C\": 0.1}": 0.5268428666350641,
+    "R1|logreg|{\"C\": 1.0}": 0.5252583943578082,
+    "R1|extratrees|{\"min_samples_leaf\": 30}": 0.5062880495911659,
+    "R2|hgb|{\"leaves\": 7, \"learning_rate\": 0.05}": 0.5920227119246465,
+    "R2|hgb|{\"leaves\": 7, \"learning_rate\": 0.1}": 0.5863965178389106,
+    "R2|hgb|{\"leaves\": 15, \"learning_rate\": 0.05}": 0.6136807889802074,
+    "R2|hgb|{\"leaves\": 15, \"learning_rate\": 0.1}": 0.5923457988064489,
+    "R2|hgb|{\"leaves\": 31, \"learning_rate\": 0.05}": 0.5960377079064494,
+    "R2|hgb|{\"leaves\": 31, \"learning_rate\": 0.1}": 0.5819111394273491,
+    "R2|hgb|{\"leaves\": 63, \"learning_rate\": 0.05}": 0.584187676947038,
+    "R2|hgb|{\"leaves\": 63, \"learning_rate\": 0.1}": 0.5865927216337904,
+    "R2|logreg|{\"C\": 0.01}": 0.5504972791428883,
+    "R2|logreg|{\"C\": 0.1}": 0.5464695770559538,
+    "R2|logreg|{\"C\": 1.0}": 0.5521239621454448,
+    "R2|extratrees|{\"min_samples_leaf\": 30}": 0.5853835822856825,
+    "R3|hgb|{\"leaves\": 7, \"learning_rate\": 0.05}": 0.5742519942117427,
+    "R3|hgb|{\"leaves\": 7, \"learning_rate\": 0.1}": 0.5753150759167545,
+    "R3|hgb|{\"leaves\": 15, \"learning_rate\": 0.05}": 0.5910143294697907,
+    "R3|hgb|{\"leaves\": 15, \"learning_rate\": 0.1}": 0.5873998500011174,
+    "R3|hgb|{\"leaves\": 31, \"learning_rate\": 0.05}": 0.5895898274116932,
+    "R3|hgb|{\"leaves\": 31, \"learning_rate\": 0.1}": 0.5803429701687317,
+    "R3|hgb|{\"leaves\": 63, \"learning_rate\": 0.05}": 0.5907975670126796,
+    "R3|hgb|{\"leaves\": 63, \"learning_rate\": 0.1}": 0.5790254436087218,
+    "R3|logreg|{\"C\": 0.01}": 0.5510641501716115,
+    "R3|logreg|{\"C\": 0.1}": 0.553620266193749,
+    "R3|logreg|{\"C\": 1.0}": 0.5609646124068174,
+    "R3|extratrees|{\"min_samples_leaf\": 30}": 0.5656957684502475,
+    "R4|hgb|{\"leaves\": 7, \"learning_rate\": 0.05}": 0.5938141293519154,
+    "R4|hgb|{\"leaves\": 7, \"learning_rate\": 0.1}": 0.5903792886061343,
+    "R4|hgb|{\"leaves\": 15, \"learning_rate\": 0.05}": 0.5987342812328608,
+    "R4|hgb|{\"leaves\": 15, \"learning_rate\": 0.1}": 0.590104790336501,
+    "R4|hgb|{\"leaves\": 31, \"learning_rate\": 0.05}": 0.6007420727934962,
+    "R4|hgb|{\"leaves\": 31, \"learning_rate\": 0.1}": 0.6055645255457215,
+    "R4|hgb|{\"leaves\": 63, \"learning_rate\": 0.05}": 0.61998994836464,
+    "R4|hgb|{\"leaves\": 63, \"learning_rate\": 0.1}": 0.6077189285144398,
+    "R4|logreg|{\"C\": 0.01}": 0.5546366955695194,
+    "R4|logreg|{\"C\": 0.1}": 0.5608347728274867,
+    "R4|logreg|{\"C\": 1.0}": 0.5674660254253632,
+    "R4|extratrees|{\"min_samples_leaf\": 30}": 0.5980978674727093
+  }
+}
